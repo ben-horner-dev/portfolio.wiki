@@ -1,4 +1,4 @@
-[frontend](../wiki/Home) / lib/logger/logger
+[frontend](../wiki/packages) / lib/logger/logger
 
 # lib/logger/logger
 

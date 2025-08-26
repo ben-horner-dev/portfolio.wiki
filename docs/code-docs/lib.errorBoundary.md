@@ -1,4 +1,4 @@
-[frontend](../wiki/Home) / lib/errorBoundary
+[frontend](../wiki/packages) / lib/errorBoundary
 
 # lib/errorBoundary
 

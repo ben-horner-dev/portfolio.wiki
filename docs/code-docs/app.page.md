@@ -1,4 +1,4 @@
-[frontend](../wiki/Home) / app/page
+[frontend](../wiki/packages) / app/page
 
 # app/page
 

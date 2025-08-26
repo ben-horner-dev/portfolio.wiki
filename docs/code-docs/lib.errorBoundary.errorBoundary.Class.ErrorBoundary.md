@@ -1,8 +1,8 @@
-[frontend](../wiki/Home) / [lib/errorBoundary/errorBoundary](../wiki/lib.errorBoundary.errorBoundary) / ErrorBoundary
+[frontend](../wiki/packages) / [lib/errorBoundary/errorBoundary](../wiki/lib.errorBoundary.errorBoundary) / ErrorBoundary
 
 # Class: ErrorBoundary
 
-Defined in: [lib/errorBoundary/errorBoundary.tsx:14](https://github.com/benhorner-dev/portfolio/blob/75295f6d4a7bf25827a302e540e7425a440ba00d/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L14)
+Defined in: [lib/errorBoundary/errorBoundary.tsx:14](https://github.com/benhorner-dev/portfolio/blob/eeec8d7996aa445b63765ec882478d554d927bc5/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L14)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [lib/errorBoundary/errorBoundary.tsx:14](https://github.com/benhorne
 
 > **new ErrorBoundary**(`props`): `ErrorBoundary`
 
-Defined in: [lib/errorBoundary/errorBoundary.tsx:15](https://github.com/benhorner-dev/portfolio/blob/75295f6d4a7bf25827a302e540e7425a440ba00d/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L15)
+Defined in: [lib/errorBoundary/errorBoundary.tsx:15](https://github.com/benhorner-dev/portfolio/blob/eeec8d7996aa445b63765ec882478d554d927bc5/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L15)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [lib/errorBoundary/errorBoundary.tsx:15](https://github.com/benhorne
 
 > **componentDidCatch**(`error`, `errorInfo`): `void`
 
-Defined in: [lib/errorBoundary/errorBoundary.tsx:24](https://github.com/benhorner-dev/portfolio/blob/75295f6d4a7bf25827a302e540e7425a440ba00d/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L24)
+Defined in: [lib/errorBoundary/errorBoundary.tsx:24](https://github.com/benhorner-dev/portfolio/blob/eeec8d7996aa445b63765ec882478d554d927bc5/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L24)
 
 Catches exceptions generated in descendant components. Unhandled exceptions will cause
 the entire component tree to unmount.
@@ -65,7 +65,7 @@ the entire component tree to unmount.
 
 > **render**(): `undefined` \| `null` \| `string` \| `number` \| `bigint` \| `boolean` \| `Iterable`\<`ReactNode`, `any`, `any`\> \| `Promise`\<`AwaitedReactNode`\> \| `Element`
 
-Defined in: [lib/errorBoundary/errorBoundary.tsx:28](https://github.com/benhorner-dev/portfolio/blob/75295f6d4a7bf25827a302e540e7425a440ba00d/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L28)
+Defined in: [lib/errorBoundary/errorBoundary.tsx:28](https://github.com/benhorner-dev/portfolio/blob/eeec8d7996aa445b63765ec882478d554d927bc5/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L28)
 
 #### Returns
 
@@ -81,7 +81,7 @@ Defined in: [lib/errorBoundary/errorBoundary.tsx:28](https://github.com/benhorne
 
 > `static` **getDerivedStateFromError**(`error`): `State`
 
-Defined in: [lib/errorBoundary/errorBoundary.tsx:20](https://github.com/benhorner-dev/portfolio/blob/75295f6d4a7bf25827a302e540e7425a440ba00d/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L20)
+Defined in: [lib/errorBoundary/errorBoundary.tsx:20](https://github.com/benhorner-dev/portfolio/blob/eeec8d7996aa445b63765ec882478d554d927bc5/apps/frontend/src/lib/errorBoundary/errorBoundary.tsx#L20)
 
 #### Parameters
 
