@@ -4,7 +4,7 @@
 
 > **getLogger**(): [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
 
-Defined in: [lib/logger/logger.ts:13](https://github.com/benhorner-dev/portfolio/blob/c7c91e35dc6c43925403c26227ef5b2949921665/apps/frontend/src/lib/logger/logger.ts#L13)
+Defined in: [lib/logger/logger.ts:13](https://github.com/benhorner-dev/portfolio/blob/0319474dcbb2e8f4a471fc5fbad2f419cba95ec4/apps/frontend/src/lib/logger/logger.ts#L13)
 
 ## Returns
 

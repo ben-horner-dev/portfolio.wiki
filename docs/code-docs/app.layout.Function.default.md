@@ -4,7 +4,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [app/layout.tsx:20](https://github.com/benhorner-dev/portfolio/blob/c7c91e35dc6c43925403c26227ef5b2949921665/apps/frontend/src/app/layout.tsx#L20)
+Defined in: [app/layout.tsx:20](https://github.com/benhorner-dev/portfolio/blob/0319474dcbb2e8f4a471fc5fbad2f419cba95ec4/apps/frontend/src/app/layout.tsx#L20)
 
 ## Parameters
 
