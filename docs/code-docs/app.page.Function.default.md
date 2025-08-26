@@ -4,7 +4,7 @@
 
 > **default**(): `Element`
 
-Defined in: [app/page.tsx:1](https://github.com/benhorner-dev/portfolio/blob/eeec8d7996aa445b63765ec882478d554d927bc5/apps/frontend/src/app/page.tsx#L1)
+Defined in: [app/page.tsx:1](https://github.com/benhorner-dev/portfolio/blob/fa7d6ffbc97f6623be9e304331d1cdf48ba7c86c/apps/frontend/src/app/page.tsx#L1)
 
 ## Returns
 
