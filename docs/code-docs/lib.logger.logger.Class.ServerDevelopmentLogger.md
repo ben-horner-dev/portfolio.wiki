@@ -2,7 +2,7 @@
 
 # Class: ServerDevelopmentLogger
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:202](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L202)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:202](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L202)
 
 ## Extends
 
@@ -28,7 +28,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:202](https://github.com/benh
 
 > **level**: `LogLevelDefault` = `LogLevelDefault.DEBUG`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:203](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L203)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:203](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L203)
 
 #### Overrides
 
@@ -40,7 +40,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:203](https://github.com/benh
 
 > **child**(`_obj?`): [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:226](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L226)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:226](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L226)
 
 #### Parameters
 
@@ -62,7 +62,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:226](https://github.com/benh
 
 > **debug**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:218](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L218)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:218](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L218)
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:218](https://github.com/benh
 
 > **error**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:210](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L210)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:210](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L210)
 
 #### Parameters
 
@@ -114,7 +114,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:210](https://github.com/benh
 
 > `protected` **formatMessage**(`msg`, `args`): `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L54)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L54)
 
 #### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benho
 
 > **info**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:206](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L206)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:206](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L206)
 
 #### Parameters
 
@@ -166,7 +166,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:206](https://github.com/benh
 
 > **trace**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:222](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L222)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:222](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L222)
 
 #### Parameters
 
@@ -192,7 +192,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:222](https://github.com/benh
 
 > **warn**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:214](https://github.com/benhorner-dev/portfolio/blob/8efe53e2ff3c6539be33b8aafd4defbb6c2cd8e1/apps/frontend/src/lib/logger/logger.ts#L214)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:214](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/logger/logger.ts#L214)
 
 #### Parameters
 
