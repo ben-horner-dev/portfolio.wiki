@@ -4,7 +4,7 @@
 
 > **extractSentryData**(`webhookData`, `resource`): `null` \| \{ `culprit?`: `string`; `event`: \{ `environment?`: `string`; `event_id`: `string`; `tags?`: `Record`\<`string`, `string`\>; `timestamp`: `string`; `user?`: \{ `email?`: `string`; `id?`: `string`; \}; \}; `id`: `string`; `level`: [`LogLevel`](../wiki/lib.logger.logger.Enumeration.LogLevel); `message`: `string`; `project`: `string`; `url?`: `string`; \}
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:145](https://github.com/benhorner-dev/portfolio/blob/326128b6682293056c5e80ff59c89ea804d21cf3/apps/frontend/src/lib/sentryWebhook/index.ts#L145)
+Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:145](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/sentryWebhook/index.ts#L145)
 
 ## Parameters
 

@@ -2,7 +2,7 @@
 
 # Class: DbError
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:1](https://github.com/benhorner-dev/portfolio/blob/326128b6682293056c5e80ff59c89ea804d21cf3/apps/frontend/src/lib/db/errors.ts#L1)
+Defined in: [apps/frontend/src/lib/db/errors.ts:1](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/db/errors.ts#L1)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [apps/frontend/src/lib/db/errors.ts:1](https://github.com/benhorner-
 
 > **new DbError**(`message`): `DbError`
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/326128b6682293056c5e80ff59c89ea804d21cf3/apps/frontend/src/lib/db/errors.ts#L2)
+Defined in: [apps/frontend/src/lib/db/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/db/errors.ts#L2)
 
 #### Parameters
 
