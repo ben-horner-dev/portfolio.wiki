@@ -2,7 +2,7 @@
 
 # Class: DomainError
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:1](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/sentryWebhook/errors.ts#L1)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:1](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/sentryWebhook/errors.ts#L1)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:1](https://github.com
 
 > **new DomainError**(`message`, `status`): `DomainError`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:3](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/sentryWebhook/errors.ts#L3)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:3](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/sentryWebhook/errors.ts#L3)
 
 #### Parameters
 
@@ -46,4 +46,4 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:3](https://github.com
 
 > **status**: `number`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)

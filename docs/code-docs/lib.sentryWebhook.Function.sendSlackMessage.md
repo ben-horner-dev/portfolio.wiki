@@ -4,7 +4,7 @@
 
 > **sendSlackMessage**(`webhookUrl`, `message`, `deps?`): `Promise`\<`void`\>
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:321](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/lib/sentryWebhook/index.ts#L321)
+Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:321](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/sentryWebhook/index.ts#L321)
 
 ## Parameters
 

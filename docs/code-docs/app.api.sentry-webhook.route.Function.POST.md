@@ -4,7 +4,7 @@
 
 > **POST**(`request`): `Promise`\<`NextResponse`\<\{ `message`: `string`; `success`: `boolean`; \}\> \| `NextResponse`\<\{ `error`: `string`; `timestamp`: `string`; \}\>\>
 
-Defined in: [apps/frontend/src/app/api/sentry-webhook/route.ts:7](https://github.com/benhorner-dev/portfolio/blob/9897d1dff570728a53e4ebc2fbad959b8489f676/apps/frontend/src/app/api/sentry-webhook/route.ts#L7)
+Defined in: [apps/frontend/src/app/api/sentry-webhook/route.ts:7](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/app/api/sentry-webhook/route.ts#L7)
 
 ## Parameters
 

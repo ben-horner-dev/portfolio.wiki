@@ -12,5 +12,6 @@
 ### lib
 
 - [constants](../wiki/lib.constants)
+- [db](../wiki/)
 - [logger](../wiki/lib.logger)
 - [sentryWebhook](../wiki/lib.sentryWebhook)
