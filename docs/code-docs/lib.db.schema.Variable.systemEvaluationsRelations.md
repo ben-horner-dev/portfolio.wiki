@@ -4,4 +4,4 @@
 
 > `const` **systemEvaluationsRelations**: `Relations`\<`"system_evaluations"`, \{ `agentConfig`: `One`\<`"agent_configs"`, `true`\>; \}\>
 
-Defined in: [apps/frontend/src/lib/db/schema.ts:175](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/schema.ts#L175)
+Defined in: [apps/frontend/src/lib/db/schema.ts:175](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/db/schema.ts#L175)

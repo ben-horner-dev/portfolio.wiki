@@ -2,7 +2,7 @@
 
 # Class: ConfigurationError
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:10](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/sentryWebhook/errors.ts#L10)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:10](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L10)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:10](https://github.co
 
 > **new ConfigurationError**(`message`): `ConfigurationError`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:11](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/sentryWebhook/errors.ts#L11)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:11](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L11)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:11](https://github.co
 
 > **status**: `number`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
 
 #### Inherited from
 

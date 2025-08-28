@@ -4,4 +4,4 @@
 
 > `const` **metadata**: `Metadata`
 
-Defined in: [apps/frontend/src/app/layout.tsx:15](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/app/layout.tsx#L15)
+Defined in: [apps/frontend/src/app/layout.tsx:15](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/app/layout.tsx#L15)

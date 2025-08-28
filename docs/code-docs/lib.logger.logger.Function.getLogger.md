@@ -4,7 +4,7 @@
 
 > **getLogger**(`service`, `isProduction?`, `isServer?`): [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:243](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L243)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:243](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L243)
 
 ## Parameters
 
