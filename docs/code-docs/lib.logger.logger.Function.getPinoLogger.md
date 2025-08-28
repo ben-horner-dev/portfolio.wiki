@@ -4,7 +4,9 @@
 
 > **getPinoLogger**(`service`): `Logger`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:231](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L231)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:445](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L445)
+
+Creates and returns a Pino logger instance.
 
 ## Parameters
 
@@ -12,6 +14,10 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:231](https://github.com/benh
 
 `string`
 
+The name of the service to be logged.
+
 ## Returns
 
 `Logger`
+
+A PinoLogger instance configured for the specified service.

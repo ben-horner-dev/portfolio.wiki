@@ -2,7 +2,7 @@
 
 # Interface: DatabaseError
 
-Defined in: [apps/frontend/src/lib/db/types.ts:57](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/db/types.ts#L57)
+Defined in: [apps/frontend/src/lib/db/types.ts:57](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/db/types.ts#L57)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:57](https://github.com/benhorner-
 
 > `optional` **cause**: `object`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:58](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/db/types.ts#L58)
+Defined in: [apps/frontend/src/lib/db/types.ts:58](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/db/types.ts#L58)
 
 #### code?
 

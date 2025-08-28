@@ -4,7 +4,7 @@
 
 > `const` **upsertSystemEvaluations**: (...`args`) => `Promise`\<\{ `agentConfigId`: `string`; `chatId`: `string`; \}\>
 
-Defined in: [apps/frontend/src/lib/db/commands/setAutoEval.ts:53](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/db/commands/setAutoEval.ts#L53)
+Defined in: [apps/frontend/src/lib/db/commands/setAutoEval.ts:53](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/db/commands/setAutoEval.ts#L53)
 
 ## Parameters
 

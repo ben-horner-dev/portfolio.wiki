@@ -2,7 +2,9 @@
 
 # Interface: Logger
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:5](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L5)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:15](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L15)
+
+Logger interface that defines the methods for logging at different levels.
 
 ## Properties
 
@@ -10,7 +12,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:5](https://github.com/benhor
 
 > **child**: (`obj?`) => `Logger`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:11](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L11)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:57](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L57)
+
+Creates a child logger with additional context.
 
 #### Parameters
 
@@ -18,9 +22,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:11](https://github.com/benho
 
 `unknown`
 
+Optional object containing additional context for the child logger.
+
 #### Returns
 
 `Logger`
+
+A new Logger instance.
 
 ***
 
@@ -28,7 +36,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:11](https://github.com/benho
 
 > **debug**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:9](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L9)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:42](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L42)
+
+Logs a debug message.
 
 #### Parameters
 
@@ -36,9 +46,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:9](https://github.com/benhor
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -50,7 +64,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:9](https://github.com/benhor
 
 > **error**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:7](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L7)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:28](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L28)
+
+Logs an error message.
 
 #### Parameters
 
@@ -58,9 +74,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:7](https://github.com/benhor
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -72,7 +92,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:7](https://github.com/benhor
 
 > **info**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:6](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L6)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:21](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L21)
+
+Logs an informational message.
 
 #### Parameters
 
@@ -80,9 +102,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:6](https://github.com/benhor
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -94,7 +120,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:6](https://github.com/benhor
 
 > **level**: `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:12](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L12)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:62](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L62)
+
+The logging level of the logger.
 
 ***
 
@@ -102,7 +130,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:12](https://github.com/benho
 
 > **trace**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:10](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L10)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:50](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L50)
+
+Logs a trace message.
 
 #### Parameters
 
@@ -110,13 +140,21 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:10](https://github.com/benho
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
 
+Additional arguments to log.
+
 #### Returns
 
 `void`
+
+#### Throws
+
+NotImplementedError if the method is not implemented.
 
 ***
 
@@ -124,7 +162,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:10](https://github.com/benho
 
 > **warn**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:8](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L8)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:35](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L35)
+
+Logs a warning message.
 
 #### Parameters
 
@@ -132,9 +172,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:8](https://github.com/benhor
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 

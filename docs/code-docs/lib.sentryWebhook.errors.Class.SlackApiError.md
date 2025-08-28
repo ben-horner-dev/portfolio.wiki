@@ -2,7 +2,7 @@
 
 # Class: SlackApiError
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:22](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L22)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:65](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/errors.ts#L65)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:22](https://github.co
 
 > **new SlackApiError**(`message`, `status`): `SlackApiError`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:23](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L23)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:80](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/errors.ts#L80)
 
 #### Parameters
 
@@ -22,13 +22,31 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:23](https://github.co
 
 `string`
 
+A descriptive message that explains the Slack API error.
+
 ##### status
 
 `number` = `502`
 
+An optional HTTP status code associated with the error. Defaults to 502.
+
 #### Returns
 
 `SlackApiError`
+
+#### Remarks
+
+The `SlackApiError` class is a specific type of `DomainError` that indicates
+an error that occurs when interacting with the Slack API. This can include
+issues such as network errors or API response errors.
+
+#### Example
+
+```ts
+const error = new SlackApiError("Failed to send message to Slack", 503);
+console.error(error.message); // "Failed to send message to Slack"
+console.error(error.status);   // 503
+```
 
 #### Overrides
 
@@ -40,7 +58,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:23](https://github.co
 
 > **status**: `number`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:20](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/errors.ts#L20)
 
 #### Inherited from
 

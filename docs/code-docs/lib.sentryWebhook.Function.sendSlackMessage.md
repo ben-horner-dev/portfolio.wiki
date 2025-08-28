@@ -4,7 +4,9 @@
 
 > **sendSlackMessage**(`webhookUrl`, `message`, `deps?`): `Promise`\<`void`\>
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:321](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/index.ts#L321)
+Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:402](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/index.ts#L402)
+
+Sends a formatted Slack message to the specified webhook URL.
 
 ## Parameters
 
@@ -12,7 +14,11 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:321](https://github.co
 
 `string`
 
+The URL of the Slack webhook to send the message to.
+
 ### message
+
+The SlackMessage object to be sent.
 
 #### blocks?
 
@@ -32,6 +38,8 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:321](https://github.co
 
 ### deps?
 
+Optional dependencies for testing, such as a custom fetch function.
+
 #### fetchFn?
 
 \{(`input`, `init?`): `Promise`\<`Response`\>; (`input`, `init?`): `Promise`\<`Response`\>; \}
@@ -39,3 +47,15 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:321](https://github.co
 ## Returns
 
 `Promise`\<`void`\>
+
+A promise that resolves when the message has been sent.
+
+## Throws
+
+SlackApiError if the Slack API responds with an error.
+
+## Example
+
+```ts
+await sendSlackMessage(slackWebhookUrl, slackMessage);
+```

@@ -4,11 +4,15 @@
 
 > **extractSentryData**(`webhookData`, `resource`): `null` \| \{ `culprit?`: `string`; `event`: \{ `environment?`: `string`; `event_id`: `string`; `tags?`: `Record`\<`string`, `string`\>; `timestamp`: `string`; `user?`: \{ `email?`: `string`; `id?`: `string`; \}; \}; `id`: `string`; `level`: [`LogLevel`](../wiki/lib.logger.logger.Enumeration.LogLevel); `message`: `string`; `project`: `string`; `url?`: `string`; \}
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:145](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/index.ts#L145)
+Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:197](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/index.ts#L197)
+
+Extracts relevant Sentry alert data from the webhook payload based on the resource type.
 
 ## Parameters
 
 ### webhookData
+
+The parsed SentryWebhookPayload object.
 
 #### action
 
@@ -188,8 +192,18 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:145](https://github.co
 
 ### resource
 
+The type of resource (e.g., "event_alert", "issue", "error").
+
 `null` | `string`
 
 ## Returns
 
 `null` \| \{ `culprit?`: `string`; `event`: \{ `environment?`: `string`; `event_id`: `string`; `tags?`: `Record`\<`string`, `string`\>; `timestamp`: `string`; `user?`: \{ `email?`: `string`; `id?`: `string`; \}; \}; `id`: `string`; `level`: [`LogLevel`](../wiki/lib.logger.logger.Enumeration.LogLevel); `message`: `string`; `project`: `string`; `url?`: `string`; \}
+
+A SentryAlert object if actionable data is found; otherwise, null.
+
+## Example
+
+```ts
+const alertData = extractSentryData(webhookPayload, resource);
+```

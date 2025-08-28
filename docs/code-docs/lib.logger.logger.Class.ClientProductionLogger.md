@@ -2,7 +2,9 @@
 
 # Class: ClientProductionLogger
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:61](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L61)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:142](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L142)
+
+Logger implementation for client production environment.
 
 ## Extends
 
@@ -28,7 +30,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:61](https://github.com/benho
 
 > **level**: `LogLevelDefault` = `LogLevelDefault.INFO`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:62](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L62)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:143](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L143)
 
 #### Overrides
 
@@ -40,7 +42,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:62](https://github.com/benho
 
 > **child**(`_obj?`): [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:104](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L104)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:210](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L210)
+
+Creates a child logger for the client production logger.
 
 #### Parameters
 
@@ -48,9 +52,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:104](https://github.com/benh
 
 `unknown`
 
+Optional object containing additional context.
+
 #### Returns
 
 [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
+
+A new ClientProductionLogger instance.
 
 #### Overrides
 
@@ -62,7 +70,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:104](https://github.com/benh
 
 > **debug**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:92](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L92)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:193](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L193)
+
+Logs a debug message if SENTRY_DEBUG is enabled and sends it to Sentry.
 
 #### Parameters
 
@@ -70,9 +80,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:92](https://github.com/benho
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -88,7 +102,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:92](https://github.com/benho
 
 > **error**(`msg`, ...`args`): `undefined` \| `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:73](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L73)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:164](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L164)
+
+Logs an error message, sends it to Sentry, and logs it to the console.
 
 #### Parameters
 
@@ -96,9 +112,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:73](https://github.com/benho
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -114,7 +134,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:73](https://github.com/benho
 
 > `protected` **formatMessage**(`msg`, `args`): `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L54)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:132](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L132)
+
+Formats a message and its arguments into a single string.
 
 #### Parameters
 
@@ -122,13 +144,19 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benho
 
 `unknown`
 
+The main message.
+
 ##### args
 
 `unknown`[]
 
+Additional arguments.
+
 #### Returns
 
 `string`
+
+A formatted string.
 
 #### Inherited from
 
@@ -140,7 +168,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benho
 
 > **info**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:64](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L64)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:150](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L150)
+
+Logs an informational message and sends it to Sentry.
 
 #### Parameters
 
@@ -148,9 +178,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:64](https://github.com/benho
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -166,7 +200,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:64](https://github.com/benho
 
 > **trace**(`_`, ...`__`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:50](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L50)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:122](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L122)
+
+Logs a trace message. Throws an error if not implemented.
 
 #### Parameters
 
@@ -174,13 +210,21 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:50](https://github.com/benho
 
 `unknown`
 
+The message to log.
+
 ##### \_\_
 
 ...`unknown`[]
 
+Additional arguments to log.
+
 #### Returns
 
 `void`
+
+#### Throws
+
+NotImplementedError
 
 #### Inherited from
 
@@ -192,7 +236,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:50](https://github.com/benho
 
 > **warn**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:83](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L83)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:179](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L179)
+
+Logs a warning message and sends it to Sentry.
 
 #### Parameters
 
@@ -200,9 +246,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:83](https://github.com/benho
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 

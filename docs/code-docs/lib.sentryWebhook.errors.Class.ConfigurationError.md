@@ -2,7 +2,7 @@
 
 # Class: ConfigurationError
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:10](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L10)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:29](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/errors.ts#L29)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:10](https://github.co
 
 > **new ConfigurationError**(`message`): `ConfigurationError`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:11](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L11)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:42](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/errors.ts#L42)
 
 #### Parameters
 
@@ -22,9 +22,24 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:11](https://github.co
 
 `string`
 
+A descriptive message that explains the configuration error.
+
 #### Returns
 
 `ConfigurationError`
+
+#### Remarks
+
+The `ConfigurationError` class is a specific type of `DomainError` that indicates
+an error related to application configuration. This can include issues such as
+missing or invalid configuration values.
+
+#### Example
+
+```ts
+const error = new ConfigurationError("Missing database configuration");
+console.error(error.message); // "Missing database configuration"
+```
 
 #### Overrides
 
@@ -36,7 +51,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:11](https://github.co
 
 > **status**: `number`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:20](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/errors.ts#L20)
 
 #### Inherited from
 

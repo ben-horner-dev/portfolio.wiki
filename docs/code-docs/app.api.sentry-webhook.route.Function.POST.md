@@ -4,7 +4,10 @@
 
 > **POST**(`request`): `Promise`\<`NextResponse`\<\{ `message`: `string`; `success`: `boolean`; \}\> \| `NextResponse`\<\{ `error`: `string`; `timestamp`: `string`; \}\>\>
 
-Defined in: [apps/frontend/src/app/api/sentry-webhook/route.ts:7](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/app/api/sentry-webhook/route.ts#L7)
+Defined in: [apps/frontend/src/app/api/sentry-webhook/route.ts:32](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/app/api/sentry-webhook/route.ts#L32)
+
+Handles incoming POST requests to the Sentry webhook endpoint.
+This function retrieves the Slack webhook URL and forwards the request to the `sentryWebhook` function.
 
 ## Parameters
 
@@ -12,6 +15,22 @@ Defined in: [apps/frontend/src/app/api/sentry-webhook/route.ts:7](https://github
 
 `NextRequest`
 
+The incoming request object containing the Sentry webhook payload.
+
 ## Returns
 
 `Promise`\<`NextResponse`\<\{ `message`: `string`; `success`: `boolean`; \}\> \| `NextResponse`\<\{ `error`: `string`; `timestamp`: `string`; \}\>\>
+
+A promise that resolves to the response from the `sentryWebhook` function.
+
+## Throws
+
+Throws an error if the processing of the webhook fails.
+
+## Example
+
+```ts
+// Example of how to call the POST endpoint
+const response = await POST(request);
+console.log(await response.json());
+```

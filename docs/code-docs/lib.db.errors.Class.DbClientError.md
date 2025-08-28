@@ -2,7 +2,7 @@
 
 # Class: DbClientError
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:15](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/db/errors.ts#L15)
+Defined in: [apps/frontend/src/lib/db/errors.ts:15](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/db/errors.ts#L15)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/db/errors.ts:15](https://github.com/benhorner
 
 > **new DbClientError**(`message`): `DbClientError`
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:16](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/db/errors.ts#L16)
+Defined in: [apps/frontend/src/lib/db/errors.ts:16](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/db/errors.ts#L16)
 
 #### Parameters
 

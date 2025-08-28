@@ -4,11 +4,15 @@
 
 > **formatSlackMessage**(`data`, `action?`): `object`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:217](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/index.ts#L217)
+Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:279](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/index.ts#L279)
+
+Formats a Sentry alert into a Slack message structure.
 
 ## Parameters
 
 ### data
+
+The SentryAlert object containing alert details.
 
 #### culprit?
 
@@ -70,9 +74,13 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:217](https://github.co
 
 `string`
 
+An optional action string that describes the context of the alert.
+
 ## Returns
 
 `object`
+
+A SlackMessage object formatted for Slack's message API.
 
 ### blocks?
 
@@ -89,3 +97,9 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:217](https://github.co
 ### username?
 
 > `optional` **username**: `string`
+
+## Example
+
+```ts
+const slackMessage = formatSlackMessage(alertData, "resolved");
+```

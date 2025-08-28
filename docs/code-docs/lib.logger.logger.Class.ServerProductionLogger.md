@@ -2,7 +2,9 @@
 
 # Class: ServerProductionLogger
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:138](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L138)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:280](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L280)
+
+Logger implementation for server production environment using Pino.
 
 ## Extends
 
@@ -14,13 +16,17 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:138](https://github.com/benh
 
 > **new ServerProductionLogger**(`pinoLogger`): `ServerProductionLogger`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:142](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L142)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:288](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L288)
+
+Creates an instance of ServerProductionLogger.
 
 #### Parameters
 
 ##### pinoLogger
 
 `Logger`
+
+The Pino logger instance to use for logging.
 
 #### Returns
 
@@ -36,7 +42,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:142](https://github.com/benh
 
 > **level**: `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:140](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L140)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:282](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L282)
 
 #### Overrides
 
@@ -48,7 +54,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:140](https://github.com/benh
 
 > **child**(`obj?`): [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:196](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L196)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:372](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L372)
+
+Creates a child logger for the server production logger.
 
 #### Parameters
 
@@ -56,9 +64,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:196](https://github.com/benh
 
 `unknown`
 
+Optional object containing additional context.
+
 #### Returns
 
 [`Logger`](../wiki/lib.logger.logger.Interface.Logger)
+
+A new ServerProductionLogger instance.
 
 #### Overrides
 
@@ -70,7 +82,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:196](https://github.com/benh
 
 > **debug**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:178](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L178)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:344](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L344)
+
+Logs a debug message using Pino if SENTRY_DEBUG is enabled and sends it to Sentry.
 
 #### Parameters
 
@@ -78,9 +92,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:178](https://github.com/benh
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -96,7 +114,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:178](https://github.com/benh
 
 > **error**(`msg`, ...`args`): `undefined` \| `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:158](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L158)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:314](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L314)
+
+Logs an error message using Pino, sends it to Sentry, and logs it to the console.
 
 #### Parameters
 
@@ -104,9 +124,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:158](https://github.com/benh
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -122,7 +146,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:158](https://github.com/benh
 
 > `protected` **formatMessage**(`msg`, `args`): `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L54)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:132](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L132)
+
+Formats a message and its arguments into a single string.
 
 #### Parameters
 
@@ -130,13 +156,19 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benho
 
 `unknown`
 
+The main message.
+
 ##### args
 
 `unknown`[]
 
+Additional arguments.
+
 #### Returns
 
 `string`
+
+A formatted string.
 
 #### Inherited from
 
@@ -148,7 +180,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:54](https://github.com/benho
 
 > **info**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:148](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L148)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:299](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L299)
+
+Logs an informational message using Pino and sends it to Sentry.
 
 #### Parameters
 
@@ -156,9 +190,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:148](https://github.com/benh
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -174,7 +212,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:148](https://github.com/benh
 
 > **trace**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:191](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L191)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:362](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L362)
+
+Logs a trace message using Pino.
 
 #### Parameters
 
@@ -182,9 +222,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:191](https://github.com/benh
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 
@@ -200,7 +244,9 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:191](https://github.com/benh
 
 > **warn**(`msg`, ...`args`): `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:168](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L168)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:329](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L329)
+
+Logs a warning message using Pino and sends it to Sentry.
 
 #### Parameters
 
@@ -208,9 +254,13 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:168](https://github.com/benh
 
 `unknown`
 
+The message to log.
+
 ##### args
 
 ...`unknown`[]
+
+Additional arguments to log.
 
 #### Returns
 

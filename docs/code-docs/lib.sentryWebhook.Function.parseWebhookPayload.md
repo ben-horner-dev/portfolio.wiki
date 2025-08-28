@@ -4,7 +4,9 @@
 
 > **parseWebhookPayload**(`rawBody`): `object`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:140](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/sentryWebhook/index.ts#L140)
+Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:183](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/sentryWebhook/index.ts#L183)
+
+Parses the raw webhook payload and validates it against the defined schema.
 
 ## Parameters
 
@@ -12,9 +14,13 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:140](https://github.co
 
 `string`
 
+The raw body of the webhook request as a string.
+
 ## Returns
 
 `object`
+
+The parsed and validated SentryWebhookPayload object.
 
 ### action
 
@@ -191,3 +197,13 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/index.ts:140](https://github.co
 #### data.triggered\_rule?
 
 > `optional` **triggered\_rule**: `string`
+
+## Throws
+
+z.ZodError if the payload does not conform to the expected schema.
+
+## Example
+
+```ts
+const webhookPayload = parseWebhookPayload(rawBody);
+```

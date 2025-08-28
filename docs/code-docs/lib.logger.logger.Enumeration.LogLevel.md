@@ -2,7 +2,9 @@
 
 # Enumeration: LogLevel
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:17](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L17)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:70](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L70)
+
+Enum representing different log levels.
 
 ## Enumeration Members
 
@@ -10,7 +12,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:17](https://github.com/benho
 
 > **DEBUG**: `"debug"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:21](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L21)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:74](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L74)
 
 ***
 
@@ -18,7 +20,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:21](https://github.com/benho
 
 > **ERROR**: `"error"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:19](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L19)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:72](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L72)
 
 ***
 
@@ -26,7 +28,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:19](https://github.com/benho
 
 > **FATAL**: `"fatal"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:22](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L22)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:75](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L75)
 
 ***
 
@@ -34,7 +36,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:22](https://github.com/benho
 
 > **INFO**: `"info"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:18](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L18)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:71](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L71)
 
 ***
 
@@ -42,4 +44,4 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:18](https://github.com/benho
 
 > **WARNING**: `"warning"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:20](https://github.com/benhorner-dev/portfolio/blob/2d7bb52a09e62a0ca314249f30a03c0108894f58/apps/frontend/src/lib/logger/logger.ts#L20)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:73](https://github.com/benhorner-dev/portfolio/blob/612fcd6420dbbaf1e67730b55c46bb5f5f65f89d/apps/frontend/src/lib/logger/logger.ts#L73)
