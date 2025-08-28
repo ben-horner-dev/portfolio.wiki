@@ -4,7 +4,7 @@
 
 > **TestHumanEvaluation** = `object`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:73](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L73)
+Defined in: [apps/frontend/src/lib/db/types.ts:73](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L73)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:73](https://github.com/benhorner-
 
 > **configId**: `string`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:74](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L74)
+Defined in: [apps/frontend/src/lib/db/types.ts:74](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L74)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:74](https://github.com/benhorner-
 
 > **courseVariety**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:80](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L80)
+Defined in: [apps/frontend/src/lib/db/types.ts:80](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L80)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:80](https://github.com/benhorner-
 
 > **evaluationSet**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:75](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L75)
+Defined in: [apps/frontend/src/lib/db/types.ts:75](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L75)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:75](https://github.com/benhorner-
 
 > **evaluatorId**: `string`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:76](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L76)
+Defined in: [apps/frontend/src/lib/db/types.ts:76](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L76)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:76](https://github.com/benhorner-
 
 > **explanationClarity**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:78](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L78)
+Defined in: [apps/frontend/src/lib/db/types.ts:78](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L78)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:78](https://github.com/benhorner-
 
 > **overallSatisfaction**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:82](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L82)
+Defined in: [apps/frontend/src/lib/db/types.ts:82](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L82)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:82](https://github.com/benhorner-
 
 > **recommendationQuality**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:77](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L77)
+Defined in: [apps/frontend/src/lib/db/types.ts:77](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L77)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:77](https://github.com/benhorner-
 
 > **relevanceToProfile**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:79](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L79)
+Defined in: [apps/frontend/src/lib/db/types.ts:79](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L79)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [apps/frontend/src/lib/db/types.ts:79](https://github.com/benhorner-
 
 > **trustworthiness**: `number`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:81](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/types.ts#L81)
+Defined in: [apps/frontend/src/lib/db/types.ts:81](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/db/types.ts#L81)

@@ -2,7 +2,7 @@
 
 # Enumeration: LogLevel
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:17](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/logger/logger.ts#L17)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:17](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L17)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:17](https://github.com/benho
 
 > **DEBUG**: `"debug"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:21](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/logger/logger.ts#L21)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:21](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L21)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:21](https://github.com/benho
 
 > **ERROR**: `"error"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:19](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/logger/logger.ts#L19)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:19](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L19)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:19](https://github.com/benho
 
 > **FATAL**: `"fatal"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:22](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/logger/logger.ts#L22)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:22](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L22)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:22](https://github.com/benho
 
 > **INFO**: `"info"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:18](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/logger/logger.ts#L18)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:18](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L18)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:18](https://github.com/benho
 
 > **WARNING**: `"warning"`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:20](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/logger/logger.ts#L20)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:20](https://github.com/benhorner-dev/portfolio/blob/b36122b529094f4aeb10592c7df5ce83d5ce1b44/apps/frontend/src/lib/logger/logger.ts#L20)
