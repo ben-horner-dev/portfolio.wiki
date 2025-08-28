@@ -2,7 +2,7 @@
 
 # Class: SlackApiError
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:22](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/sentryWebhook/errors.ts#L22)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:22](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/sentryWebhook/errors.ts#L22)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:22](https://github.co
 
 > **new SlackApiError**(`message`, `status`): `SlackApiError`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:23](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/sentryWebhook/errors.ts#L23)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:23](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/sentryWebhook/errors.ts#L23)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:23](https://github.co
 
 > **status**: `number`
 
-Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
+Defined in: [apps/frontend/src/lib/sentryWebhook/errors.ts:2](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/sentryWebhook/errors.ts#L2)
 
 #### Inherited from
 

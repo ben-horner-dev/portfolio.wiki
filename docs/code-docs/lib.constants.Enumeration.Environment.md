@@ -2,7 +2,7 @@
 
 # Enumeration: Environment
 
-Defined in: [apps/frontend/src/lib/constants.ts:1](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/constants.ts#L1)
+Defined in: [apps/frontend/src/lib/constants.ts:1](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/constants.ts#L1)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [apps/frontend/src/lib/constants.ts:1](https://github.com/benhorner-
 
 > **DEVELOPMENT**: `"development"`
 
-Defined in: [apps/frontend/src/lib/constants.ts:3](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/constants.ts#L3)
+Defined in: [apps/frontend/src/lib/constants.ts:3](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/constants.ts#L3)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [apps/frontend/src/lib/constants.ts:3](https://github.com/benhorner-
 
 > **PREVIEW**: `"preview"`
 
-Defined in: [apps/frontend/src/lib/constants.ts:4](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/constants.ts#L4)
+Defined in: [apps/frontend/src/lib/constants.ts:4](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/constants.ts#L4)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [apps/frontend/src/lib/constants.ts:4](https://github.com/benhorner-
 
 > **PRODUCTION**: `"production"`
 
-Defined in: [apps/frontend/src/lib/constants.ts:2](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/constants.ts#L2)
+Defined in: [apps/frontend/src/lib/constants.ts:2](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/constants.ts#L2)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [apps/frontend/src/lib/constants.ts:2](https://github.com/benhorner-
 
 > **TRUE**: `"true"`
 
-Defined in: [apps/frontend/src/lib/constants.ts:5](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/constants.ts#L5)
+Defined in: [apps/frontend/src/lib/constants.ts:5](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/constants.ts#L5)
