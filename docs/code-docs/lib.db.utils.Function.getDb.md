@@ -6,7 +6,7 @@
 
 > **getDb**(`uri`, `env`): `Promise`\<\{ `close`: () => `Promise`\<`void`\>; `db`: [`Database`](../wiki/lib.db.types.TypeAlias.Database); \}\>
 
-Defined in: [apps/frontend/src/lib/db/utils.ts:19](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/db/utils.ts#L19)
+Defined in: [apps/frontend/src/lib/db/utils.ts:19](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/utils.ts#L19)
 
 ### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [apps/frontend/src/lib/db/utils.ts:19](https://github.com/benhorner-
 
 > **getDb**(`uri`, `env`): `Promise`\<\{ `close`: () => `Promise`\<`void`\>; `db`: [`ServerLessDatabase`](../wiki/lib.db.types.TypeAlias.ServerLessDatabase); \}\>
 
-Defined in: [apps/frontend/src/lib/db/utils.ts:26](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/db/utils.ts#L26)
+Defined in: [apps/frontend/src/lib/db/utils.ts:26](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/utils.ts#L26)
 
 ### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [apps/frontend/src/lib/db/utils.ts:26](https://github.com/benhorner-
 
 > **getDb**(`uri`, `env?`): `Promise`\<\{ `close`: () => `Promise`\<`void`\>; `db`: [`Database`](../wiki/lib.db.types.TypeAlias.Database); \}\>
 
-Defined in: [apps/frontend/src/lib/db/utils.ts:33](https://github.com/benhorner-dev/portfolio/blob/cd20b4d606c18f29feb7cd86063cd20cc62ea1ac/apps/frontend/src/lib/db/utils.ts#L33)
+Defined in: [apps/frontend/src/lib/db/utils.ts:33](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/utils.ts#L33)
 
 ### Parameters
 

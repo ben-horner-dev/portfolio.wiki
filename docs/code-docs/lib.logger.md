@@ -40,9 +40,9 @@ Re-exports [LogLevel](../wiki/lib.logger.logger.Enumeration.LogLevel)
 
 ***
 
-### ServerDevelopmentLogger
+### ServerDevLogger
 
-Re-exports [ServerDevelopmentLogger](../wiki/lib.logger.logger.Class.ServerDevelopmentLogger)
+Re-exports [ServerDevLogger](../wiki/lib.logger.logger.Class.ServerDevLogger)
 
 ***
 
