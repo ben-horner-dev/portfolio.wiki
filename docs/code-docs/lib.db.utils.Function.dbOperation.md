@@ -4,7 +4,7 @@
 
 > **dbOperation**\<`T`, `R`\>(`operation`): `Promise`\<(...`args`) => `Promise`\<`R`\>\>
 
-Defined in: [apps/frontend/src/lib/db/utils.ts:84](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/db/utils.ts#L84)
+Defined in: [apps/frontend/src/lib/db/utils.ts:84](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/utils.ts#L84)
 
 ## Type Parameters
 

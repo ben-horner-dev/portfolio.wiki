@@ -4,7 +4,7 @@
 
 > `const` **upsertRetrievalEvaluation**: (...`args`) => `Promise`\<\{ `agentConfigId`: `string`; `chatId`: `string`; \}\>
 
-Defined in: [apps/frontend/src/lib/db/commands/setAutoEval.ts:17](https://github.com/benhorner-dev/portfolio/blob/a3967d95a59abeea45a067c5fa145955ce77f856/apps/frontend/src/lib/db/commands/setAutoEval.ts#L17)
+Defined in: [apps/frontend/src/lib/db/commands/setAutoEval.ts:17](https://github.com/benhorner-dev/portfolio/blob/35fc4c7f79c87b6d58371753b39668403ddf328b/apps/frontend/src/lib/db/commands/setAutoEval.ts#L17)
 
 ## Parameters
 
