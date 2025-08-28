@@ -2,7 +2,7 @@
 
 # Class: DbOpError
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:8](https://github.com/benhorner-dev/portfolio/blob/12c2107b7cc5a615d450cc57ab0e5d925bbeddc5/apps/frontend/src/lib/db/errors.ts#L8)
+Defined in: [apps/frontend/src/lib/db/errors.ts:8](https://github.com/benhorner-dev/portfolio/blob/3ca24188925ecc73a95e263a9d1416d74938895a/apps/frontend/src/lib/db/errors.ts#L8)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/db/errors.ts:8](https://github.com/benhorner-
 
 > **new DbOpError**(`message`): `DbOpError`
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:9](https://github.com/benhorner-dev/portfolio/blob/12c2107b7cc5a615d450cc57ab0e5d925bbeddc5/apps/frontend/src/lib/db/errors.ts#L9)
+Defined in: [apps/frontend/src/lib/db/errors.ts:9](https://github.com/benhorner-dev/portfolio/blob/3ca24188925ecc73a95e263a9d1416d74938895a/apps/frontend/src/lib/db/errors.ts#L9)
 
 #### Parameters
 

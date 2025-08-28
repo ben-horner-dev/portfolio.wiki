@@ -10,7 +10,7 @@
 
 - [ClientDevelopmentLogger](../wiki/lib.logger.logger.Class.ClientDevelopmentLogger)
 - [ClientProductionLogger](../wiki/lib.logger.logger.Class.ClientProductionLogger)
-- [ServerDevLogger](../wiki/lib.logger.logger.Class.ServerDevLogger)
+- [ServerDevelopmentLogger](../wiki/lib.logger.logger.Class.ServerDevelopmentLogger)
 - [ServerProductionLogger](../wiki/lib.logger.logger.Class.ServerProductionLogger)
 
 ## Interfaces
