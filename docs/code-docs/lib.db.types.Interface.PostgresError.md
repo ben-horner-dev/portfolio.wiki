@@ -2,7 +2,7 @@
 
 # Interface: PostgresError
 
-Defined in: [apps/frontend/src/lib/db/types.ts:65](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/types.ts#L65)
+Defined in: [apps/frontend/src/lib/db/types.ts:65](https://github.com/benhorner-dev/portfolio/blob/12c2107b7cc5a615d450cc57ab0e5d925bbeddc5/apps/frontend/src/lib/db/types.ts#L65)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/db/types.ts:65](https://github.com/benhorner-
 
 > **cause**: `object`
 
-Defined in: [apps/frontend/src/lib/db/types.ts:66](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/types.ts#L66)
+Defined in: [apps/frontend/src/lib/db/types.ts:66](https://github.com/benhorner-dev/portfolio/blob/12c2107b7cc5a615d450cc57ab0e5d925bbeddc5/apps/frontend/src/lib/db/types.ts#L66)
 
 #### code
 

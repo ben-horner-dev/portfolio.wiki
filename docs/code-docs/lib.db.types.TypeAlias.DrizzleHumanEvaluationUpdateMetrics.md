@@ -4,4 +4,4 @@
 
 > **DrizzleHumanEvaluationUpdateMetrics** = `Omit`\<[`DrizzleHumanEvaluationUpdateAll`](../wiki/lib.db.types.TypeAlias.DrizzleHumanEvaluationUpdateAll), `"configId"` \| `"evaluatorId"`\>
 
-Defined in: [apps/frontend/src/lib/db/types.ts:40](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/types.ts#L40)
+Defined in: [apps/frontend/src/lib/db/types.ts:40](https://github.com/benhorner-dev/portfolio/blob/12c2107b7cc5a615d450cc57ab0e5d925bbeddc5/apps/frontend/src/lib/db/types.ts#L40)

@@ -4,7 +4,7 @@
 
 > `const` **setHumanEval**: (...`args`) => `Promise`\<`string`\>
 
-Defined in: [apps/frontend/src/lib/db/commands/setHumanEval.ts:12](https://github.com/benhorner-dev/portfolio/blob/f534aaf1f73a04187e6ae751824f0529f9a5b5bb/apps/frontend/src/lib/db/commands/setHumanEval.ts#L12)
+Defined in: [apps/frontend/src/lib/db/commands/setHumanEval.ts:12](https://github.com/benhorner-dev/portfolio/blob/12c2107b7cc5a615d450cc57ab0e5d925bbeddc5/apps/frontend/src/lib/db/commands/setHumanEval.ts#L12)
 
 ## Parameters
 
