@@ -2,7 +2,7 @@
 
 # Interface: Logger
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:5](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L5)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:5](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L5)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:5](https://github.com/benhor
 
 > **child**: (`obj?`) => `Logger`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:11](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L11)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:11](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L11)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:11](https://github.com/benho
 
 > **debug**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:9](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L9)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:9](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L9)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:9](https://github.com/benhor
 
 > **error**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:7](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L7)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:7](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L7)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:7](https://github.com/benhor
 
 > **info**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:6](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L6)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:6](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L6)
 
 #### Parameters
 
@@ -94,7 +94,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:6](https://github.com/benhor
 
 > **level**: `string`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:12](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L12)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:12](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L12)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:12](https://github.com/benho
 
 > **trace**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:10](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L10)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:10](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L10)
 
 #### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [apps/frontend/src/lib/logger/logger.ts:10](https://github.com/benho
 
 > **warn**: (`msg`, ...`args`) => `void`
 
-Defined in: [apps/frontend/src/lib/logger/logger.ts:8](https://github.com/benhorner-dev/portfolio/blob/af8f40dbe63b02082cb88421ea1239d046a1b24d/apps/frontend/src/lib/logger/logger.ts#L8)
+Defined in: [apps/frontend/src/lib/logger/logger.ts:8](https://github.com/benhorner-dev/portfolio/blob/0e9d0e504e7eee41beb58859ec8f4465c8293147/apps/frontend/src/lib/logger/logger.ts#L8)
 
 #### Parameters
 
