@@ -2,7 +2,7 @@
 
 # Class: DbQueryError
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:22](https://github.com/benhorner-dev/portfolio/blob/3ca24188925ecc73a95e263a9d1416d74938895a/apps/frontend/src/lib/db/errors.ts#L22)
+Defined in: [apps/frontend/src/lib/db/errors.ts:22](https://github.com/benhorner-dev/portfolio/blob/fc63b3561a53f963c482e279519a4050f5e23272/apps/frontend/src/lib/db/errors.ts#L22)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [apps/frontend/src/lib/db/errors.ts:22](https://github.com/benhorner
 
 > **new DbQueryError**(`message`): `DbQueryError`
 
-Defined in: [apps/frontend/src/lib/db/errors.ts:23](https://github.com/benhorner-dev/portfolio/blob/3ca24188925ecc73a95e263a9d1416d74938895a/apps/frontend/src/lib/db/errors.ts#L23)
+Defined in: [apps/frontend/src/lib/db/errors.ts:23](https://github.com/benhorner-dev/portfolio/blob/fc63b3561a53f963c482e279519a4050f5e23272/apps/frontend/src/lib/db/errors.ts#L23)
 
 #### Parameters
 

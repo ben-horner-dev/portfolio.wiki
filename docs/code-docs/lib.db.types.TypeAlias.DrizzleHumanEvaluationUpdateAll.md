@@ -4,4 +4,4 @@
 
 > **DrizzleHumanEvaluationUpdateAll** = `Omit`\<[`DrizzleNewHumanEvaluation`](../wiki/lib.db.types.TypeAlias.DrizzleNewHumanEvaluation), `"id"` \| `"evaluationSet"` \| `"evaluatedAt"` \| `"createdAt"`\>
 
-Defined in: [apps/frontend/src/lib/db/types.ts:36](https://github.com/benhorner-dev/portfolio/blob/3ca24188925ecc73a95e263a9d1416d74938895a/apps/frontend/src/lib/db/types.ts#L36)
+Defined in: [apps/frontend/src/lib/db/types.ts:36](https://github.com/benhorner-dev/portfolio/blob/fc63b3561a53f963c482e279519a4050f5e23272/apps/frontend/src/lib/db/types.ts#L36)
