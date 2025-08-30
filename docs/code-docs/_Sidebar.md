@@ -7,6 +7,10 @@
 - [layout](../wiki/app.layout)
 - [page](../wiki/app.page)
 
+### atoms
+
+- [p](../wiki/atoms.p)
+
 - [flags](../wiki/flags)
 - [instrumentation](../wiki/instrumentation)
 - [instrumentation-client](../wiki/instrumentation-client)
@@ -16,3 +20,6 @@
 - [db](../wiki/)
 - [logger](../wiki/lib.logger)
 - [sentryWebhook](../wiki/lib.sentryWebhook)
+
+- [Typography](../wiki/Typography)
+- [TypographyP](../wiki/TypographyP)

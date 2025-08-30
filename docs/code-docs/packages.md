@@ -6,6 +6,7 @@
 - [app/global-error](../wiki/app.global-error)
 - [app/layout](../wiki/app.layout)
 - [app/page](../wiki/app.page)
+- [atoms/p](../wiki/atoms.p)
 - [flags](../wiki/flags)
 - [instrumentation](../wiki/instrumentation)
 - [instrumentation-client](../wiki/instrumentation-client)
@@ -25,3 +26,5 @@
 - [lib/sentryWebhook/errors](../wiki/lib.sentryWebhook.errors)
 - [lib/sentryWebhook/schema](../wiki/lib.sentryWebhook.schema)
 - [lib/sentryWebhook/types](../wiki/lib.sentryWebhook.types)
+- [Typography](../wiki/Typography)
+- [TypographyP](../wiki/TypographyP)
