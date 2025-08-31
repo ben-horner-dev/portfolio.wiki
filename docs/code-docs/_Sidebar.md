@@ -3,17 +3,11 @@
 ### app
 
 - [api](../wiki/)
+- [constants](../wiki/app.constants)
 - [global-error](../wiki/app.global-error)
 - [layout](../wiki/app.layout)
 - [page](../wiki/app.page)
 
-- [BackgroundImage](../wiki/BackgroundImage)
-- [Button](../wiki/Button)
-- [Chat](../wiki/Chat)
-- [ChatComponents](../wiki/ChatComponents)
-- [ChatHeader](../wiki/ChatHeader)
-- [ChatInput](../wiki/ChatInput)
-- [ChatServiceModule](../wiki/ChatServiceModule)
 ### components
 
 - [atoms](../wiki/)
@@ -21,25 +15,14 @@
 - [organisms](../wiki/)
 - [templates](../wiki/)
 
-- [configLoader](../wiki/configLoader)
-- [configParser](../wiki/configParser)
 - [constants](../wiki/constants)
-- [ErrorFallback](../wiki/ErrorFallback)
-- [Fallback](../wiki/Fallback)
-- [Fallback](../wiki/Fallback-1)
 - [flags](../wiki/flags)
-- [Footer](../wiki/Footer)
-- [H1](../wiki/H1)
-- [Hero](../wiki/Hero)
-- [HeroCTA](../wiki/HeroCTA)
-- [Input](../wiki/Input)
 - [instrumentation](../wiki/instrumentation)
 - [instrumentation-client](../wiki/instrumentation-client)
 ### lib
 
-- [configLoader](../wiki/)
-- [configParser](../wiki/)
-- [constants](../wiki/lib.constants)
+- [configLoader](../wiki/lib.configLoader)
+- [configParser](../wiki/lib.configParser)
 - [db](../wiki/)
 - [errors](../wiki/lib.errors)
 - [getContentConfig](../wiki/lib.getContentConfig)
@@ -51,15 +34,3 @@
 - [stores](../wiki/)
 - [types](../wiki/lib.types)
 - [utils](../wiki/lib.utils)
-
-- [LogoButton](../wiki/LogoButton)
-- [Message](../wiki/Message)
-- [Navigation](../wiki/Navigation)
-- [NavigationButton](../wiki/NavigationButton)
-- [SendButton](../wiki/SendButton)
-- [SocialLink](../wiki/SocialLink)
-- [Socials](../wiki/Socials)
-- [Socials](../wiki/Socials-1)
-- [Templates](../wiki/Templates)
-- [TypingIndicator](../wiki/TypingIndicator)
-- [TypographyH1](../wiki/TypographyH1)
