@@ -7,12 +7,9 @@
 - [error](../wiki/app.error)
 - [global-error](../wiki/app.global-error)
 - [layout](../wiki/app.layout)
+- [not-found](../wiki/app.not-found)
 - [page](../wiki/app.page)
 
-- [ChatMessagesWrapper](../wiki/ChatMessagesWrapper)
-- [ChatMessagesWrapper](../wiki/ChatMessagesWrapper-1)
-- [ChatWindowWrapper](../wiki/ChatWindowWrapper)
-- [ChatWindowWrapper](../wiki/ChatWindowWrapper-1)
 ### components
 
 - [atoms](../wiki/)
@@ -20,7 +17,6 @@
 - [organisms](../wiki/)
 - [templates](../wiki/)
 
-- [DisabledChat](../wiki/DisabledChat)
 - [flags](../wiki/flags)
 - [instrumentation](../wiki/instrumentation)
 - [instrumentation-client](../wiki/instrumentation-client)
@@ -43,9 +39,4 @@
 - [types](../wiki/lib.types)
 - [utils](../wiki/lib.utils)
 
-- [LoginButton](../wiki/LoginButton)
-- [LoginButton](../wiki/LoginButton-1)
-- [LoginOverlay](../wiki/LoginOverlay)
-- [MessageWrapper](../wiki/MessageWrapper)
 - [middleware](../wiki/middleware)
-- [NotFound](../wiki/NotFound)
