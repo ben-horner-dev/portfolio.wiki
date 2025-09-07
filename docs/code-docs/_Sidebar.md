@@ -1,6 +1,5 @@
 ## API
 
-- [Accordion](../wiki/Accordion)
 ### app
 
 - [api](../wiki/)
@@ -11,7 +10,6 @@
 - [not-found](../wiki/app.not-found)
 - [page](../wiki/app.page)
 
-- [ChatMessagesWrapper](../wiki/ChatMessagesWrapper)
 ### components
 
 - [atoms](../wiki/)
@@ -19,14 +17,6 @@
 - [organisms](../wiki/)
 - [templates](../wiki/)
 
-- [Constants](../wiki/Constants)
-- [CourseLinkParser](../wiki/CourseLinkParser)
-- [explore](../wiki/explore)
-- [explore.agent](../wiki/explore.agent)
-- [explore.tools.mockRag](../wiki/explore.tools.mockRag)
-- [explore.utils](../wiki/explore.utils)
-- [ExploreCache](../wiki/ExploreCache)
-- [FinalAnswerTool](../wiki/FinalAnswerTool)
 - [flags](../wiki/flags)
 - [instrumentation](../wiki/instrumentation)
 - [instrumentation-client](../wiki/instrumentation-client)
@@ -34,6 +24,7 @@
 
 - [configLoader](../wiki/lib.configLoader)
 - [configParser](../wiki/lib.configParser)
+- [constants](../wiki/lib.constants)
 - [db](../wiki/)
 - [errors](../wiki/lib.errors)
 - [explore](../wiki/)
@@ -49,11 +40,3 @@
 - [utils](../wiki/lib.utils)
 
 - [middleware](../wiki/middleware)
-- [mockLLM](../wiki/mockLLM)
-- [OpenAI](../wiki/OpenAI)
-- [oracleResponseParser](../wiki/oracleResponseParser)
-- [ragGraphSearchTool](../wiki/ragGraphSearchTool)
-- [ragGraphSearchTool](../wiki/ragGraphSearchTool-1)
-- [ThoughtlessOracleResponseParser](../wiki/ThoughtlessOracleResponseParser)
-- [Thoughts](../wiki/Thoughts)
-- [utils](../wiki/utils)
