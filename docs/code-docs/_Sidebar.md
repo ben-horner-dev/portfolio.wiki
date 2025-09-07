@@ -7,7 +7,6 @@
 - [error](../wiki/app.error)
 - [global-error](../wiki/app.global-error)
 - [layout](../wiki/app.layout)
-- [not-found](../wiki/app.not-found)
 - [page](../wiki/app.page)
 
 ### components
@@ -39,4 +38,7 @@
 - [types](../wiki/lib.types)
 - [utils](../wiki/lib.utils)
 
+- [MessageWrapper](../wiki/MessageWrapper)
 - [middleware](../wiki/middleware)
+- [NotFound](../wiki/NotFound)
+- [TypingIndicator](../wiki/TypingIndicator)
