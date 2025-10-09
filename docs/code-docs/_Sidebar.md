@@ -10,7 +10,6 @@
 - [not-found](../wiki/app.not-found)
 - [page](../wiki/app.page)
 
-- [ChatMessagesWrapper](../wiki/ChatMessagesWrapper)
 ### components
 
 - [atoms](../wiki/)
@@ -41,4 +40,3 @@
 - [utils](../wiki/lib.utils)
 
 - [middleware](../wiki/middleware)
-- [NavigationButton](../wiki/NavigationButton)
