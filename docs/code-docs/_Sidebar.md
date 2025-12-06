@@ -3,13 +3,14 @@
 ### app
 
 - [api](../wiki/)
-- [constants](../wiki/app.constants)
 - [error](../wiki/app.error)
 - [global-error](../wiki/app.global-error)
 - [layout](../wiki/app.layout)
-- [not-found](../wiki/app.not-found)
 - [page](../wiki/app.page)
 
+- [Background](../wiki/Background)
+- [ChatMessagesWrapper](../wiki/ChatMessagesWrapper)
+- [ChatWindowWrapper](../wiki/ChatWindowWrapper)
 ### components
 
 - [atoms](../wiki/)
@@ -17,14 +18,17 @@
 - [organisms](../wiki/)
 - [templates](../wiki/)
 
+- [constants](../wiki/constants)
+- [constants](../wiki/constants-1)
+- [Fallback](../wiki/Fallback)
+- [FeatureFlagWebhookErrors](../wiki/FeatureFlagWebhookErrors)
 - [flags](../wiki/flags)
-- [instrumentation](../wiki/instrumentation)
+- [Instrumentation](../wiki/Instrumentation)
 - [instrumentation-client](../wiki/instrumentation-client)
 ### lib
 
 - [configLoader](../wiki/lib.configLoader)
 - [configParser](../wiki/lib.configParser)
-- [constants](../wiki/lib.constants)
 - [db](../wiki/)
 - [errors](../wiki/lib.errors)
 - [explore](../wiki/)
@@ -33,11 +37,19 @@
 - [hooks](../wiki/)
 - [identity](../wiki/)
 - [logger](../wiki/lib.logger)
-- [neo4j](../wiki/lib.neo4j)
+- [neo4j](../wiki/)
 - [schema](../wiki/lib.schema)
 - [sentryWebhook](../wiki/lib.sentryWebhook)
 - [stores](../wiki/)
-- [types](../wiki/lib.types)
 - [utils](../wiki/lib.utils)
 
+- [LoginButton](../wiki/LoginButton)
+- [MessageWrapper](../wiki/MessageWrapper)
+- [NavigationButton](../wiki/NavigationButton)
+- [neo4j](../wiki/neo4j)
+- [NotFound](../wiki/NotFound)
 - [proxy](../wiki/proxy)
+- [SentryWebhookTypes](../wiki/SentryWebhookTypes)
+- [Socials](../wiki/Socials)
+- [types](../wiki/types)
+- [Typography](../wiki/Typography)
