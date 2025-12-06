@@ -1,0 +1,191 @@
+[frontend](../wiki/packages) / lib/neo4j/models
+
+# lib/neo4j/models
+
+## Interfaces
+
+- [Models](../wiki/lib.neo4j.models.Interface.Models)
+
+## Functions
+
+- [createModels](../wiki/lib.neo4j.models.Function.createModels)
+
+## References
+
+### AchievementModel
+
+Re-exports [AchievementModel](../wiki/lib.neo4j.models.Achievement.TypeAlias.AchievementModel)
+
+***
+
+### AchievementProperties
+
+Re-exports [AchievementProperties](../wiki/lib.neo4j.models.Achievement.Interface.AchievementProperties)
+
+***
+
+### CodeChunkModel
+
+Re-exports [CodeChunkModel](../wiki/lib.neo4j.models.CodeChunk.TypeAlias.CodeChunkModel)
+
+***
+
+### CodeChunkProperties
+
+Re-exports [CodeChunkProperties](../wiki/lib.neo4j.models.CodeChunk.Interface.CodeChunkProperties)
+
+***
+
+### CodeFileModel
+
+Re-exports [CodeFileModel](../wiki/lib.neo4j.models.CodeFile.TypeAlias.CodeFileModel)
+
+***
+
+### CodeFileProperties
+
+Re-exports [CodeFileProperties](../wiki/lib.neo4j.models.CodeFile.Interface.CodeFileProperties)
+
+***
+
+### DegreeModel
+
+Re-exports [DegreeModel](../wiki/lib.neo4j.models.Degree.TypeAlias.DegreeModel)
+
+***
+
+### DegreeProperties
+
+Re-exports [DegreeProperties](../wiki/lib.neo4j.models.Degree.Interface.DegreeProperties)
+
+***
+
+### DesignPrincipleModel
+
+Re-exports [DesignPrincipleModel](../wiki/lib.neo4j.models.DesignPrinciple.TypeAlias.DesignPrincipleModel)
+
+***
+
+### DesignPrincipleProperties
+
+Re-exports [DesignPrincipleProperties](../wiki/lib.neo4j.models.DesignPrinciple.Interface.DesignPrincipleProperties)
+
+***
+
+### EducationModel
+
+Re-exports [EducationModel](../wiki/lib.neo4j.models.Education.TypeAlias.EducationModel)
+
+***
+
+### EducationProperties
+
+Re-exports [EducationProperties](../wiki/lib.neo4j.models.Education.Interface.EducationProperties)
+
+***
+
+### EmploymentModel
+
+Re-exports [EmploymentModel](../wiki/lib.neo4j.models.Employment.TypeAlias.EmploymentModel)
+
+***
+
+### EmploymentProperties
+
+Re-exports [EmploymentProperties](../wiki/lib.neo4j.models.Employment.Interface.EmploymentProperties)
+
+***
+
+### InstitutionModel
+
+Re-exports [InstitutionModel](../wiki/lib.neo4j.models.Institution.TypeAlias.InstitutionModel)
+
+***
+
+### InstitutionProperties
+
+Re-exports [InstitutionProperties](../wiki/lib.neo4j.models.Institution.Interface.InstitutionProperties)
+
+***
+
+### PatternModel
+
+Re-exports [PatternModel](../wiki/lib.neo4j.models.Pattern.TypeAlias.PatternModel)
+
+***
+
+### PatternProperties
+
+Re-exports [PatternProperties](../wiki/lib.neo4j.models.Pattern.Interface.PatternProperties)
+
+***
+
+### ProfileModel
+
+Re-exports [ProfileModel](../wiki/lib.neo4j.models.Profile.TypeAlias.ProfileModel)
+
+***
+
+### ProfileProperties
+
+Re-exports [ProfileProperties](../wiki/lib.neo4j.models.Profile.Interface.ProfileProperties)
+
+***
+
+### ProjectModel
+
+Re-exports [ProjectModel](../wiki/lib.neo4j.models.Project.TypeAlias.ProjectModel)
+
+***
+
+### ProjectProperties
+
+Re-exports [ProjectProperties](../wiki/lib.neo4j.models.Project.Interface.ProjectProperties)
+
+***
+
+### ReferenceModel
+
+Re-exports [ReferenceModel](../wiki/lib.neo4j.models.Reference.TypeAlias.ReferenceModel)
+
+***
+
+### ReferenceProperties
+
+Re-exports [ReferenceProperties](../wiki/lib.neo4j.models.Reference.Interface.ReferenceProperties)
+
+***
+
+### SkillModel
+
+Re-exports [SkillModel](../wiki/lib.neo4j.models.Skill.TypeAlias.SkillModel)
+
+***
+
+### SkillProperties
+
+Re-exports [SkillProperties](../wiki/lib.neo4j.models.Skill.Interface.SkillProperties)
+
+***
+
+### SubjectModel
+
+Re-exports [SubjectModel](../wiki/lib.neo4j.models.Subject.TypeAlias.SubjectModel)
+
+***
+
+### SubjectProperties
+
+Re-exports [SubjectProperties](../wiki/lib.neo4j.models.Subject.Interface.SubjectProperties)
+
+***
+
+### TechnologyModel
+
+Re-exports [TechnologyModel](../wiki/lib.neo4j.models.Technology.TypeAlias.TechnologyModel)
+
+***
+
+### TechnologyProperties
+
+Re-exports [TechnologyProperties](../wiki/lib.neo4j.models.Technology.Interface.TechnologyProperties)

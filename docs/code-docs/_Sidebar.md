@@ -33,10 +33,11 @@
 - [hooks](../wiki/)
 - [identity](../wiki/)
 - [logger](../wiki/lib.logger)
+- [neo4j](../wiki/lib.neo4j)
 - [schema](../wiki/lib.schema)
 - [sentryWebhook](../wiki/lib.sentryWebhook)
 - [stores](../wiki/)
 - [types](../wiki/lib.types)
 - [utils](../wiki/lib.utils)
 
-- [middleware](../wiki/middleware)
+- [proxy](../wiki/proxy)
