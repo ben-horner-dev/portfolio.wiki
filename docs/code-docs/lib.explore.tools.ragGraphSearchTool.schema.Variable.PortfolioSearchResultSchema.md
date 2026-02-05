@@ -1,7 +1,0 @@
-[frontend](../wiki/packages) / [lib/explore/tools/ragGraphSearchTool/schema](../wiki/lib.explore.tools.ragGraphSearchTool.schema) / PortfolioSearchResultSchema
-
-# Variable: PortfolioSearchResultSchema
-
-> `const` **PortfolioSearchResultSchema**: `ZodObject`\<\{ `achievements`: `ZodOptional`\<`ZodNullable`\<`ZodArray`\<`ZodString`\>\>\>; `codeSnippets`: `ZodOptional`\<`ZodNullable`\<`ZodArray`\<`ZodUnknown`\>\>\>; `company`: `ZodOptional`\<`ZodNullable`\<`ZodString`\>\>; `completedDate`: `ZodString`; `complexity`: `ZodNumber`; `description`: `ZodString`; `fileCount`: `ZodNumber`; `githubUrl`: `ZodOptional`\<`ZodNullable`\<`ZodString`\>\>; `id`: `ZodString`; `impact`: `ZodOptional`\<`ZodNullable`\<`ZodString`\>\>; `liveUrl`: `ZodOptional`\<`ZodNullable`\<`ZodString`\>\>; `matchType`: `ZodEnum`\<\{ `graph`: `"graph"`; `hybrid`: `"hybrid"`; `semantic`: `"semantic"`; \}\>; `patterns`: `ZodArray`\<`ZodString`\>; `position`: `ZodOptional`\<`ZodNullable`\<`ZodString`\>\>; `resultType`: `ZodOptional`\<`ZodNullable`\<`ZodString`\>\>; `role`: `ZodString`; `score`: `ZodNumber`; `skills`: `ZodArray`\<`ZodString`\>; `technologies`: `ZodArray`\<`ZodString`\>; `title`: `ZodString`; \}, `$strip`\>
-
-Defined in: [apps/frontend/src/lib/explore/tools/ragGraphSearchTool/schema.ts:9](https://github.com/benhorner-dev/portfolio/blob/5c5653ac34746da33d80d6d66c975943a53413a8/apps/frontend/src/lib/explore/tools/ragGraphSearchTool/schema.ts#L9)
